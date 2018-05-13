@@ -1,12 +1,12 @@
 # v3.1
 * ~~Enter/double click installing/running~~
-* Read local game info
+* ~~Read local game info~~
 * IDF support
 * Game images
   * Adaptive size
   * Zoom
 * Game info link
-* Updating games
+* ~~Updating games~~
 * Installing percents
 * Removing question
 * Toggle sidebar, settings access (button/menu)
