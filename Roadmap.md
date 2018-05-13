@@ -16,7 +16,7 @@
 * Read local game info
 * IDF support
 * Game images
-* Adaptive size
+  * Adaptive size
   * Zoom
 * Game info link
 * Updating games
