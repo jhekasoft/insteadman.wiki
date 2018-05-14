@@ -18,7 +18,7 @@
 * Checking app updates
 * I18n
 * Hotkeys (remove game)
-* Sorting by date
+* ~~Sorting by date~~
 * ~~Sorting by size~~
 * ~~Refresh on start~~
 
