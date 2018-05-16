@@ -9,7 +9,7 @@
 * ~~Updating games~~
 * Installing percents
 * Removing question
-* Toggle sidebar, settings access (button/menu)
+* ~~Toggle sidebar, settings access (button/menu)~~
 * ~~Settings~~
   * ~~Form~~
   * ~~INSTEAD~~
