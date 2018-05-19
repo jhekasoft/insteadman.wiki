@@ -1,5 +1,6 @@
 # v3.2
 * Open game by URL
+* Proxy
 
 # v3.1
 * ~~Enter/double click installing/running~~
