@@ -1,7 +1,7 @@
 # v3.2
 * Open game by URL
 * Proxy
-* Game I without INSTEAD
+* Game installing without INSTEAD
 
 # v3.1
 * ~~Enter/double click installing/running~~
