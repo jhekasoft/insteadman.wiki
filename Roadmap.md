@@ -26,11 +26,11 @@
 * ~~Images downloading (13.04.2018)~~
 * ~~Installing/removing progress in list (without percents) (14.04.2018)~~
 * ~~Built-in INSTEAD (22.04.2018)~~
-* Binaries
-  * macOS
+* ~~Binaries~~
+  * ~~macOS~~
   * ~~Windows (22.04.2018)~~
   * ~~GNU/Linux (22.04.2018)~~
 * Distribution packages
-  * macOS
+  * ~~macOS~~
   * ~~Windows~~
   * GNU/Linux
