@@ -1,3 +1,6 @@
+# v3.2
+* Open game by URL
+
 # v3.1
 * ~~Enter/double click installing/running~~
 * ~~Read local game info~~
