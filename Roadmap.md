@@ -12,7 +12,7 @@
   * Zoom
 * Game info link
 * ~~Updating games~~
-* Installing percents
+* ~~Installing percents~~
 * Removing question
 * ~~Toggle sidebar, settings access (button/menu)~~
 * ~~Settings~~
