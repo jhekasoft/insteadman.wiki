@@ -21,7 +21,7 @@
   * ~~Repositories~~
   * ~~About~~
 * Checking app updates
-* I18n
+* ~~I18n~~
 * Hotkeys (remove game)
 * ~~Sorting by date~~
 * ~~Sorting by size~~
