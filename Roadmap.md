@@ -26,7 +26,7 @@
 * ~~Sorting by date~~
 * ~~Sorting by size~~
 * ~~Refresh on start~~
-* Main form code refactoring
+* ~~Main form code refactoring~~
 
 # v3.0 (beta)
 * ~~Images downloading (13.04.2018)~~
